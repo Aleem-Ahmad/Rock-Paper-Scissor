@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="Assets/images.png" type="image/x-icon">
+</head>
+
+<body>
+
+    <header>
+        <h2 id="heading">
+            Rock Paper Scissor
+        </h2>
+        
+    </head>
+
+    <main>
+        
+        <p>Choose one of the <span>Cards</span></p>
+        <div class="cards-container">
+            <div
+                class="card"
+                onclick="checkGame('rock')">
+                <img src="Assets/rock.png" alt="rock">
+            </div>
+            <div
+                class="card"
+                onclick="checkGame('paper')">
+                <img src="Assets/paper.png" alt="paper">
+            </div>
+            <div
+                class="card"
+                onclick="checkGame('scissor')">
+                <img src="Assets/scissor.png" alt="scisssor">
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p id="user">
+            
+        </p>
+
+        <p id="computer">
+
+        </p>
+
+        <h2 id="result"></h2>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
